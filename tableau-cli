@@ -1,0 +1,15 @@
+#!/bin/sh
+# Run tableau_cli.py on the prepared Python of .venv-cli (no uv work per call).
+# One-time setup, also after deleting .venv-cli:   ./tableau-cli --setup-env
+here=$(cd "$(dirname "$0")" && pwd)
+if [ -x "$here/.venv-cli/Scripts/python.exe" ]; then py="$here/.venv-cli/Scripts/python.exe"; else py="$here/.venv-cli/bin/python"; fi
+if [ "$1" = "--setup-env" ]; then
+  uv venv "$here/.venv-cli" --python 3.13 --allow-existing || exit 1
+  if [ -x "$here/.venv-cli/Scripts/python.exe" ]; then py="$here/.venv-cli/Scripts/python.exe"; else py="$here/.venv-cli/bin/python"; fi
+  uv pip install --python "$py" -r "$here/cli-requirements.txt" || exit 1
+  "$py" -X utf8 "$here/tableau_cli.py" --help >/dev/null || exit 1
+  echo "tableau-cli ready: $here/.venv-cli"
+  exit 0
+fi
+if [ ! -x "$py" ]; then echo "tableau-cli: no prepared Python in $here/.venv-cli. Run: $0 --setup-env" >&2; exit 2; fi
+exec "$py" -X utf8 "$here/tableau_cli.py" "$@"

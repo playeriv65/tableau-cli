@@ -1,0 +1,2 @@
+# Third-party packages of tableau_cli.py (its script header lists the same). None: the CLI uses the standard library only.
+# tableau_data_pane.py and tableau_desktop_ui.py need frida; the CLI reads them without importing.

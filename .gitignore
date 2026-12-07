@@ -1,0 +1,26 @@
+__pycache__/
+.ruff_cache/
+# Large inputs and generated evidence stay out of version control.
+corpus/inputs/
+corpus/r-library/
+corpus/run-*/
+corpus/*.twbx
+corpus/*.svg
+corpus/*.png
+corpus/coverage.json
+*.twbx
+*.svg
+*.pdf
+*.png
+.cli-cache/
+.venv-cli/
+.pytest_cache/
+.live-check/
+.env
+.env.*
+*.twb
+*.hyper
+*.xlsx
+*.csv
+*.log
+tableau_command_descriptions.json
