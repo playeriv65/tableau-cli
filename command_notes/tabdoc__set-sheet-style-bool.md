@@ -4,9 +4,9 @@ Prefer: tableau-cli sheet style  (it builds the arguments for you; `tableau-cli 
 
 ## Use
 Boolean Format pane / header settings:
-- Hide Field Labels for Rows / Columns (checklist item 15): `saDisplayFieldLabels` false.
-- Show Header off for an axis (item 46, e.g. A5 84, A7 22): `saDisplayHeader` false on `elementAxis` + the axis field.
-- Show Header off for a discrete header (item 46, A7 59): `saDisplayHeader` false on `elementLabel` + the dimension
+- Hide Field Labels for Rows / Columns: `saDisplayFieldLabels` false.
+- Show Header off for an axis: `saDisplayHeader` false on `elementAxis` + the axis field.
+- Show Header off for a discrete header: `saDisplayHeader` false on `elementLabel` + the dimension
   (the pill menu's Show Header does the same; see tabdoc__show-header.md).
 
 ## Arguments that worked

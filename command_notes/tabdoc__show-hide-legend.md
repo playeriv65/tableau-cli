@@ -35,7 +35,7 @@ could not hide a legend.
 - Returns `{}` for success and for a field that has no legend; check the window.
 
 ## Example
-    run tabdoc:show-hide-legend {"worksheet":"d6-a","legend-type":"color","legend-names":["[federated.1stationary0000000000000].[none:Rep:nk]"],"show-legend":false}
-    read window d6-a
+    run tabdoc:show-hide-legend {"worksheet":"Sheet 1","legend-type":"color","legend-names":["[<datasource-id>].[none:Rep:nk]"],"show-legend":false}
+    read window Sheet 1
 
 Verified live: hide removed the color card, show re-added it; no document import.

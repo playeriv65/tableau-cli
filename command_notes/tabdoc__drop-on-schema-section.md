@@ -18,7 +18,7 @@ while the pane groups by table.
 - The Group by command is not in the catalogue and no QAction carries it (793 actions listed,
   a command recording). The strings `add-to-folder`,
   `build-data-schema-field-folder-context-menu`, `set-data-preview-custom-field-order` exist in tabdoc.dll without a
-  command description. The Data pane is an embedded web page, so by the user's ruling no UI path was tried.
+  command description. The Data pane is an embedded web page, and the CLI only drives native controls.
 - Result: folders are unsupported in the CLI.
 
 ## Example

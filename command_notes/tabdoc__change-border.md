@@ -3,7 +3,7 @@ Prefer: tableau-cli mark border  (it builds the arguments for you; `tableau-cli 
 # tabdoc:change-border
 
 ## Use
-Marks card > Color > Effects > Border (CIS 63, white mark borders). No catalogue entry: runs by registry id. Found by
+Marks card > Color > Effects > Border. No catalogue entry: runs by registry id. Found by
 calling the picker popup's `UberColorPickerWidget::HandleColorSwatchClicked` through Frida (the popup is a
 `UberColorPickerCtrlDark` combo box; its swatch click commits).
 

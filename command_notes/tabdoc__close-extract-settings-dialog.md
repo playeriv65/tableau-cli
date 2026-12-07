@@ -8,7 +8,7 @@ whose dialog is a web page without Qt buttons: closing it runs `tabdoc:extract {
 JSON cannot carry)}` with the dialog's defaults, and the bridge reads `get-extract-history` back (row count). The file
 is written at the next save (`workbook save-as` with `createExtract: true`). The old sequence below sets the extract
 up without the dialog's own command, which is why it answered success and created nothing on Excel and CSV sources
-(only the pivoted Likert text source took it). Options of the dialog (filters, aggregation, incremental) are not
+(only the pivoted Survey text source took it). Options of the dialog (filters, aggregation, incremental) are not
 reachable: the dialog is a web page.
 
 Extract the data source (Data > data source > Extract Data..., Extract button). The extract is
@@ -24,14 +24,14 @@ made in two native steps: this command sets the extract up without the dialog, a
    "is-extract-single-table-selected":true,"extract-should-aggregate":false,"extract-should-roll-up-dates":false,
    "extract-sampling-setting":0,"extract-sampling":0,"extract-current-selected-table":"<table>",
    "is-extract-incremental-refresh-enable":false,"extract-should-incremental-refresh":false}`
-   `<table>` is the relation name (`Likert`, or `Pivot` after a pivot). It answers `{}`; the datasource is still not
+   `<table>` is the relation name (`Survey`, or `Pivot` after a pivot). It answers `{}`; the datasource is still not
    an extract and `get-extract-history` is empty: the extract is pending.
 3. `tableau-cli workbook save-as '{"filePath":"<abs>.twbx","createExtract":true}'` (or `tableau-cli workbook save` with `createExtract`): Tableau
    asks "To save the workbook, you must either create the extract or click Cancel and use a Live connection." in a
    message box (title Pending Extract Creation); `createExtract` presses Create extract. Without it the save blocks
    on that box.
 - Saved XML: `<extract count='-1' enabled='true' object-id='Pivot' units='records' user-specific='false'>` and the
-  datasource `<connection class='hyper' dbname='Data/replica.twb Files/Likert (likert).hyper' ... tablename='Extract'>`
+  datasource `<connection class='hyper' dbname='Data/replica.twb Files/Survey (survey).hyper' ... tablename='Extract'>`
   with `<refresh-event refresh-type='create' rows-inserted='5'>`; the `.twbx` holds the `.hyper` file.
 
 ## Preconditions
@@ -44,7 +44,7 @@ made in two native steps: this command sets the extract up without the dialog, a
   Creation prompt appears, `get-extract-history` stays empty, and the saved .twbx has no `<extract>` and no .hyper
   (the source stays `excel-direct`). Tried: `extract-current-selected-table` as the relation name `Orders` and as the
   logical table id of `read datasource-tables` (`Orders_<hash>`), and `is-extract-single-table-selected` true and false.
-  The sequence was verified only for the Likert text source (`textscan`). Treat an extract of an Excel source as not
+  The sequence was verified only for the Survey text source (`textscan`). Treat an extract of an Excel source as not
   possible through the CLI; check the saved XML for `<extract` before relying on it.
 - `launch-extract-settings-dialog` opens the real Extract Data dialog, which the UI guard closes, so it only shows
   the dialog; do not use it. Do not reuse a store id from an earlier launch: create a new store.
@@ -54,4 +54,4 @@ made in two native steps: this command sets the extract up without the dialog, a
 ## Example
     run tabdoc:create-datasource-filter-store {"datasource":"<ds>","is-extract":true}
     run tabdoc:close-extract-settings-dialog @close.json
-    tableau-cli workbook save-as {"filePath":"D:/.../out.twbx","createExtract":true}
+    tableau-cli workbook save-as {"filePath":"C:/TableauCLI/out.twbx","createExtract":true}

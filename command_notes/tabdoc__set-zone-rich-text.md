@@ -18,7 +18,7 @@ Edit Text of a dashboard text object, and of the dashboard title zone (that one 
 ## Traps
 - A whitespace-only run is dropped. The text zone gets `forceUpdate="true"`. 1 undo step.
 - A parameter card's title is a different command, `tabdoc:set-parameter-title-rich-text {parameter-name,
-  rich-text-content, dashboard}`; not run live (the workbook had no parameter and creating one is batch E3).
+  rich-text-content, dashboard}`; not run live (the workbook had no parameter).
 
 ## Example
     run tabdoc:set-zone-rich-text '{"dashboard":"Dashboard 1","zone-id":3,"rich-text-content":"<p style=\"white-space:pre-wrap\"><span style=\"font-size:24pt\">12%</span></p>"}'

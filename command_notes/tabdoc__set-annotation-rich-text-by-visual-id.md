@@ -11,7 +11,7 @@ Edits an annotation's text, with fonts and field references.
   font-size: 14pt">Top rep</span> sales</p>` stores `<run bold="true" fontcolor="#ff0000" fontsize="14">`.
 - A field reference is the entity-escaped name: `<p>Sales &lt;Rep&gt; total &lt;SUM(Total)&gt;</p>` is stored as
   `<run><![CDATA[Sales <[ds].[none:Rep:nk]> total <[ds].[sum:Total:qk]>]]></run>` and renders the selected mark's
-  values (`Sales Andrews total 438`).
+  values (`Example annotation`).
 
 ## Preconditions
 - The annotation exists (create-annotation). Returns `{}`.

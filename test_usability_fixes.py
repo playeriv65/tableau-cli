@@ -1,4 +1,4 @@
-"""Fixes from the coursework tests: Data Source page, shown sheets, leftover dialogs, search, locale, cache, palettes."""
+"""CLI regression tests: Data Source page, shown sheets, leftover dialogs, search, locale, cache, palettes."""
 
 import contextlib
 import io
@@ -431,8 +431,8 @@ class CatalogueCacheTest(TestCase):
 
 
 class QualifyFieldTest(TestCase):
-    SOURCES = {"datasources": [{"name": "federated.abc", "caption": "Orders (stationary2)"},
-                               {"name": "federated.def", "caption": "Likert"}]}
+    SOURCES = {"datasources": [{"name": "federated.abc", "caption": "Sales Data"},
+                               {"name": "federated.def", "caption": "Survey"}]}
 
     def bridge(self):
         bridge = mock.Mock()
@@ -440,7 +440,7 @@ class QualifyFieldTest(TestCase):
         return bridge
 
     def test_a_caption_becomes_the_internal_name_and_an_internal_name_stays(self):
-        body = {"field": "[Orders (stationary2)].[none:Item:nk]", "shelf": "rows"}
+        body = {"field": "[Sales Data].[none:Item:nk]", "shelf": "rows"}
         self.assertEqual(tableau_cli.qualify_field(self.bridge(), body),
                          {"field": "[federated.abc].[none:Item:nk]", "shelf": "rows"})
         same = {"field": "[federated.def].[none:Item:nk]"}
@@ -451,8 +451,8 @@ class QualifyFieldTest(TestCase):
         self.assertIs(tableau_cli.qualify_field(self.bridge(), unknown), unknown)
         bridge = mock.Mock()
         bridge.call.return_value = (200, {"datasources": self.SOURCES["datasources"] * 2 + [
-            {"name": "federated.zzz", "caption": "Likert"}]})
-        twice = {"field": "[Likert].[x]"}
+            {"name": "federated.zzz", "caption": "Survey"}]})
+        twice = {"field": "[Survey].[x]"}
         self.assertIs(tableau_cli.qualify_field(bridge, twice), twice)
         bridge = mock.Mock()
         self.assertEqual(tableau_cli.qualify_field(bridge, {"shelf": "rows"}), {"shelf": "rows"})

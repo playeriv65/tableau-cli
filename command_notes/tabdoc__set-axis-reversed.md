@@ -21,6 +21,6 @@ Registered in the External API, so `invokeCommand` runs it directly. Stored as
 - Read back with `get-axis-options` (`shouldReverseAxis`).
 
 ## Example
-    run tabdoc:set-axis-reversed {"worksheet":"d5-scatter","fn":"[federated.1stationary0000000000000].[sum:Total:qk]","axis-orientation":"o-vert","duplicate-index":0,"should-reverse-axis":true}
+    run tabdoc:set-axis-reversed {"worksheet":"Scatter Plot","fn":"[<datasource-id>].[sum:Total:qk]","axis-orientation":"o-vert","duplicate-index":0,"should-reverse-axis":true}
 Verified live: the saved XML holds `reverse="true"` and the render shows 0K at the top. No
 document import.

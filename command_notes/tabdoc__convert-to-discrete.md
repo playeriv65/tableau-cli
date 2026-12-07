@@ -21,4 +21,4 @@ average median count count-d min max std-dev std-dev-p var var-p.
   defaultSort.
 
 ## Example
-    tableau-cli field set '{"field":"[Units]","defaultAggregation":"average"}' --datasource "Orders (Stationary Company Sales)"
+    tableau-cli field set '{"field":"[Units]","defaultAggregation":"average"}' --datasource "Sales Data"

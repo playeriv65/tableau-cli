@@ -9,8 +9,7 @@ Dual Axis on a measure. The command that works is the pill context menu item
 ## Arguments that worked
 - The sheet has two measures on Rows (or Columns). `field` is the second one (the pill whose menu offers Dual Axis).
 - Result, as the UI gives it: the shelf becomes `(a + b)`, `fold="true"` in the axis style, one pane per measure,
-  and Measure Names on Color on every pane (legend "Measure Names"). The native path adds Measure Names by itself;
-  the old XML tool did not.
+  and Measure Names on Color on every pane (legend "Measure Names"). Tableau adds Measure Names automatically.
 - Then `tabdoc:set-axis-fold-state` with `synchronized` for Synchronize Axis (tabdoc__set-axis-fold-state.md).
 
 ## Preconditions

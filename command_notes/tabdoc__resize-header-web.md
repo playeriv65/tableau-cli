@@ -27,6 +27,6 @@ All take `visual-id-pres-model: {"worksheet": "<sheet>", "dashboard": ""}`; `wor
 - Clear Manual Sizing: `tabdoc__clear-sheet-style-attributes.md`.
 
 ## Example
-    run --show d6-a tabdoc:resize-header-web {"visual-id-pres-model":{"worksheet":"d6-a","dashboard":""},"size":140,"is-x-axis":false,"fn":"[federated.1stationary0000000000000].[none:Rep:nk]"}
+    run --show "Sheet 1" tabdoc:resize-header-web {"visual-id-pres-model":{"worksheet":"Sheet 1","dashboard":""},"size":140,"is-x-axis":false,"fn":"[<datasource-id>].[none:Rep:nk]"}
 
 Verified live: the rules above in the saved worksheet XML, no document import.

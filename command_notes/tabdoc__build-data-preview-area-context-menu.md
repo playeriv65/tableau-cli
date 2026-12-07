@@ -9,11 +9,11 @@ this menu, finds the item by its label and runs the item's own command, by the r
 because `connection-add-pivot` and `connection-remove-pivot` are not in the catalogue and `run` cannot send them.
 
 ## Arguments that worked
-- Raw: `{"field-names":["[<ds>].[Dislike]","[<ds>].[Like]"],"datasource":"<ds>"}`. The field names must be qualified
-  with the datasource; a bare `[Dislike]` answers error 8EAB519C "No such datasource". The menu lists the items for
+- Raw: `{"field-names":["[<ds>].[Q1]","[<ds>].[Q5]"],"datasource":"<ds>"}`. The field names must be qualified
+  with the datasource; a bare `[Q1]` answers error 8EAB519C "No such datasource". The menu lists the items for
   that selection, `isVisible` false for the ones that do not apply (Remove Pivot on unpivoted columns).
-- Command, pivot the five Likert columns (selection of columns = the fields):
-  `tableau-cli datasource grid-menu '{"fields":["[Dislike]","[Slightly Dislike]","[Neutral]","[Slightly Like]","[Like]"],"item":["Pivot"]}' --datasource <ds>`
+- Command, pivot the five survey columns (selection of columns = the fields):
+  `tableau-cli datasource grid-menu '{"fields":["[Q1]","[Q2]","[Q3]","[Q4]","[Q5]"],"item":["Pivot"]}' --datasource <ds>`
   The result lists the grid's columns afterwards: `[Pivot Field Names]`, `[Pivot Field Values]`.
 - Remove: `{"fields":["[Pivot Field Values]"],"item":["Remove Pivot"]}` gives the five original columns back.
 - `{"fields":[...],"list":true}` lists the menu items.
@@ -31,6 +31,6 @@ because `connection-add-pivot` and `connection-remove-pivot` are not in the cata
 - The relation is named `Pivot`; a later extract needs `extract-current-selected-table` `Pivot`.
 
 ## Example
-    run tabui:data-catalog-connect-to-file {"dsclass":"excel-direct","filepath":"D:/.../likert.xlsx"}
+    run tabui:data-catalog-connect-to-file {"dsclass":"excel-direct","filepath":"C:/TableauCLI/survey.xlsx"}
     read datasources
-    tableau-cli datasource grid-menu {"fields":["[Dislike]","[Like]"],"item":["Pivot"]} --datasource <ds>
+    tableau-cli datasource grid-menu {"fields":["[Q1]","[Q5]"],"item":["Pivot"]} --datasource <ds>

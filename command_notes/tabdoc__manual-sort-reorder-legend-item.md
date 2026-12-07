@@ -20,7 +20,7 @@ shows the target worksheet, reads the member order after each move, and restores
 ## Traps
 - `tabdoc:manual-sort-reorder` (members by name) fails with HTTP 500 for every `source-item` form tried (plain,
   quoted, with `items-to-reorder`, with `visual-id-pres-model`). `manual-sort-reorder-by-indices` crashed Tableau
-  with guessed indices (HANDOFF.txt); neither is used.
+  with guessed indices; neither is used.
 
 ## Example
 

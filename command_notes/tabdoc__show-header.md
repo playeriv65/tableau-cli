@@ -1,8 +1,7 @@
 # tabdoc:show-header
 
 ## Use
-The pill context menu's "Show Header" check item for a discrete pill on Rows or Columns (checklist item 46,
-A7 59). A toggle: it flips the pill's header display. Not in the command catalogue and not known to
+The pill context menu's "Show Header" check item for a discrete pill on Rows or Columns. A toggle: it flips the pill's header display. Not in the command catalogue and not known to
 `invokeCommand` ("Unknown command"): Tableau registers it with the pill menu and gives the menu item an id.
 
 ## Arguments that worked
@@ -27,6 +26,6 @@ A7 59). A toggle: it flips the pill's header display. Not in the command catalog
   tabdoc__set-sheet-style-bool.md); verified to write the same XML.
 
 ## Example
-`pillMenu` with `{"shelf": "columns", "field": "[federated.1stationary0000000000000].[none:Rep:nk]",
+`pillMenu` with `{"shelf": "columns", "field": "[<datasource-id>].[none:Rep:nk]",
 "item": "Show Header", "checked": false}` then `checked: true` to restore. Verified live: `value="false"`
 then `value="true"` in the XML, the Rep headers disappear from the render; the same call again runs nothing.

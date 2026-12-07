@@ -29,7 +29,7 @@ Registered in the External API, so `invokeCommand` runs it directly. It writes
 ## Example
 ```json
 {"namespace": "tabdoc", "command": "set-axis-title", "parameters": {
-  "visual-id-pres-model": {"worksheet": "Sheet 1"}, "fn": "[federated.1stationary0000000000000].[sum:Total:qk]",
+  "visual-id-pres-model": {"worksheet": "Sheet 1"}, "fn": "[<datasource-id>].[sum:Total:qk]",
   "axis-orientation": "o-vert", "duplicate-index": 0, "axis-title": "Total Sales"}}
 ```
 Verified live: the saved .twb holds `title ... value='Total Sales'`, the render shows the new

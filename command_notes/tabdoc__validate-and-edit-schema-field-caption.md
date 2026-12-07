@@ -8,7 +8,7 @@ Data pane > field > Rename. Command: `tableau-cli field set '{"field":"[Rep]","c
 
 ## Arguments that worked
 `{"unique-name":"[ds].[Rep]","caption":"Salesperson"}` gives `<column caption="Salesperson" name="[Rep]">`;
-headers render "Salesperson" (checklist item 16).
+headers render "Salesperson".
 
 ## Preconditions
 - `unique-name` is `[datasource internal name].[Field]`.
@@ -17,4 +17,4 @@ headers render "Salesperson" (checklist item 16).
 - A caption another field already has is refused by the validation; the grouped command fails with Tableau's message.
 
 ## Example
-    tableau-cli field set '{"field":"[Rep]","caption":"Salesperson"}' --datasource "Orders (Stationary Company Sales)"
+    tableau-cli field set '{"field":"[Rep]","caption":"Salesperson"}' --datasource "Sales Data"

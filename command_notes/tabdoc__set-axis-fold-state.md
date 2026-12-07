@@ -21,6 +21,6 @@ Stored as `synchronized="true"` on the axis `encoding attr="space" fold="true"`.
 - The CLI may report "Tableau showed a dialog: Edit Axis [...]"; the change is applied.
 
 ## Example
-    run tabdoc:set-axis-fold-state {"worksheet":"d5-line","fn":"[federated.1stationary0000000000000].[min:Total:qk]","axis-orientation":"o-vert","duplicate-index":0,"axis-fold-state":"synchronized"}
+    run tabdoc:set-axis-fold-state {"worksheet":"Line Chart","fn":"[<datasource-id>].[min:Total:qk]","axis-orientation":"o-vert","duplicate-index":0,"axis-fold-state":"synchronized"}
 Verified live: XML `synchronized="true"`, `get-axis-options` answers `synchronized`, the render
 shows both axes 0 to 2100. No document import.

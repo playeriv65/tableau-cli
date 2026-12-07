@@ -17,4 +17,4 @@ Live: `default-format="mmm yyyy"`. An empty string is the automatic format.
 - `field-vector` takes `[datasource internal name].[Field]`, not the caption. The grouped command builds it.
 
 ## Example
-    tableau-cli field set '{"field":"[OrderDate]","dateFormat":"mmm yyyy"}' --datasource "Orders (Stationary Company Sales)"
+    tableau-cli field set '{"field":"[OrderDate]","dateFormat":"mmm yyyy"}' --datasource "Sales Data"

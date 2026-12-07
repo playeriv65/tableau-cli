@@ -4,7 +4,7 @@ Prefer: tableau-cli sheet title  (it builds the arguments for you; `tableau-cli 
 
 ## Use
 Worksheet > Show Title. A toggle without arguments: it flips the shown worksheet's title card. This is the command
-the UI runs (recorded with tableau_command_recorder.py); tabdoc:show-title is not what the menu runs.
+the UI runs; tabdoc:show-title is not what the menu runs.
 
 ## Arguments that worked
 None. Run it as the Worksheet menu action: `DesktopUi.run_command("183b455b0ac356c6")` (bridge: `UI_COMMANDS` in

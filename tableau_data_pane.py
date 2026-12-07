@@ -43,7 +43,7 @@ UNREGISTERED_COMMANDS = {
     "set-primitive": "214475e6be456c",
     "change-aggregation": "21fc011294a8ad",
     "change-field-type": "2176cfb61cb311",
-    # Analysis menu items (QAction ids, runs/ui-command-recorder/evidence/actions1.json). The menu labels are the
+    # Analysis menu items (QAction ids). The menu labels are the
     # reverse of the names: "Show Column Grand Totals" runs show-row-totals, "Show Row Grand Totals" show-col-totals.
     "show-row-totals": "216b1f4fee2dd3",
     "show-col-totals": "2104cb11723119",

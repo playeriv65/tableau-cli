@@ -18,7 +18,7 @@ y-over-y, ytd-growth.
 
 ## Traps
 - Only the clicked pill changes: SUM(Total) on Columns became `[cum:sum:Total:qk]` while the same field on Label stayed
-  `[sum:Total:qk]` (the old MCP tool changed every pill of the field).
+  `[sum:Total:qk]`.
 - The pill's field instance changes name (`cum:`, `pcto:`, `win:`, `rank:`, a `:N` suffix after later edits): read the
   new name from `read shelves`, or from the grouped command result of `table-calc`.
 - Default Compute Using is Table (down) (`ordering-type="Columns"`); edit it with `tableau-cli pill table-calc`.

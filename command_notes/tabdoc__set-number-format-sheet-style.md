@@ -33,7 +33,7 @@ Replaces `format-worksheets` numberFormats.
   `string`, value null.
 
 ## Example
-    run tabdoc:set-number-format-sheet-style {"sheet":"d6-a","style-attribute":"saTextFormat","style-contexts":[{"element-instance-id":"","field-vector":["[federated.1stationary0000000000000].[sum:Total:qk]"],"style-element":"elementCell","style-scope":"fsNone","style-class":"dcNormal"}],"number-formatting-options":{"formatCode":"custom-percentage","decimalPlaces":0,"lcid":1033}}
+    run tabdoc:set-number-format-sheet-style {"sheet":"Sheet 1","style-attribute":"saTextFormat","style-contexts":[{"element-instance-id":"","field-vector":["[<datasource-id>].[sum:Total:qk]"],"style-element":"elementCell","style-scope":"fsNone","style-class":"dcNormal"}],"number-formatting-options":{"formatCode":"custom-percentage","decimalPlaces":0,"lcid":1033}}
 
 Verified live: `<style-rule element="cell"><format attr="text-format" field=... value="p0%"/>`
 (elementAxis and elementLabel wrote their own rules the same way).

@@ -21,4 +21,4 @@ Builds the Edit Group model of a group field; `categorical-bin-rename-bin`, `cat
 - Each command writes the group at once; the Other group exists only while it has members.
 
 ## Example
-    tableau-cli field group '{"field":"[Region (group)]","move":[{"members":["Central"],"to":null}]}' --datasource "Orders (Stationary Company Sales)"
+    tableau-cli field group '{"field":"[Region (group)]","move":[{"members":["Central"],"to":null}]}' --datasource "Sales Data"

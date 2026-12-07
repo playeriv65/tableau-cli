@@ -20,6 +20,6 @@ Run by registry id (`UNREGISTERED_COMMANDS`, not in the catalogue). XML: `<aggre
   of global state.
 
 ## Example
-    run tabdoc:aggregate-measures {} --show n2-a
+    run tabdoc:aggregate-measures {} --show "Sheet 1"
 Verified live: `<aggregation value="false"/>`, the render becomes one mark per row; back on
 with a second call.

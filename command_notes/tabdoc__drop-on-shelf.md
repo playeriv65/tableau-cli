@@ -44,7 +44,7 @@ Add the average of Sales last on Rows; the grouped command does the instance loo
 
     tableau-cli field add '{"field":"[<ds>].[avg:Sales:qk]","shelf":"rows"}' --sheet "Sheet 1"
 
-## Drop a measure on an existing axis: Measure Values (CIS 40, batch n2)
+## Drop a measure on an existing axis: Measure Values
 Sheet: Rep on Rows, SUM(Total) on Columns. Drag SUM(Units) from the Data pane onto that axis: `drop-on-shelf` with
 `shelf-drop-target-position` `{"shelfType":"columns-shelf","shelfPosIndex":0,"shelfDropAction":"combine",
 "isOverlay":false,"isFolded":false,"encodingTypePresModel":{"encodingType":"invalid-encoding"},"isOverride":false}`

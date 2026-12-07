@@ -19,13 +19,13 @@ Dashboard and story formatting: shading, title, subtitle, text, story point capt
 - The board exists. The title rule only matters when the title is shown (`tabdoc:show-storyboard-title`).
 
 ## Traps
-- The old MCP tool wrote `element="table"` for the dashboard; Tableau's own command writes `dashboard`.
+- Tableau stores the style rule under the dashboard element.
 - Not tried: `saFontWeight`, `saFontStyle`, `saTextAlign` (names are in the enum), clearing a format.
 
 ## Example
     run tabdoc:set-sheet-style-int '{"sheet":"d7-dash","style-attribute":"saFontSize","value-int":20,"style-contexts":[{"styleElement":"elementDashTitle","styleScope":"fsNone","styleClass":"dcNormal","fieldVector":[],"elementInstanceId":""}]}'
 
-## Grand Total label (CIS 13, batch n2)
+## Grand Total label
 `style-attribute` `saTotalLabel` renames "Grand Total" (Analysis > Totals label): `style-contexts` one context
 `{"element-instance-id":"","field-vector":[],"style-element":"elementWorksheet","style-scope":"fsNone","style-class":"dcNormal"}`,
 `value-string` `Overall`. Stored `<style-rule element="worksheet"><format attr="total-label" value="Overall"/>`; the

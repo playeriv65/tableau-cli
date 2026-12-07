@@ -26,4 +26,4 @@ number decimals 0 -> `n#,##0`; automatic removes `default-format`.
   steps). Run directly, send it twice.
 
 ## Example
-    tableau-cli field set '{"field":"[Total]","numberFormat":{"type":"currency","decimals":0}}' --datasource "Orders (Stationary Company Sales)"
+    tableau-cli field set '{"field":"[Total]","numberFormat":{"type":"currency","decimals":0}}' --datasource "Sales Data"

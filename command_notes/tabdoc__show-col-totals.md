@@ -16,6 +16,6 @@ reverse of the command name).
   `<cols total="true">`, and the corner shows a grand total of the grand totals.
 
 ## Example
-    run tabdoc:show-col-totals {"worksheet":"n2-a"} --show n2-a
+    run tabdoc:show-col-totals {"worksheet":"Sheet 1"} --show "Sheet 1"
 Verified live: on and off, render with the Grand Total column. The label is renamed by
 `set-sheet-style-string` `saTotalLabel` (tabdoc__set-sheet-style-string.md).

@@ -25,7 +25,6 @@ Dimension/Attribute/Measure aggregation, Sort..., Remove) without driving the UI
 Pill menu of a discrete dimension on Columns lists: Filter..., Show Filter, Show Highlighter, Sort...,
 Show Header (`tabdoc:show-header shelf-item-id="1"`), Include in Tooltip, Edit Aliases..., Find in Data pane,
 Dimension, Attribute, Measure > Minimum/Maximum/Count/Count (Distinct) (`tabdoc:change-aggregation aggregation=...
-shelf-selection-model={...}`), Edit in Shelf, Remove. The Measure items are the in-place aggregation change
-(checklist items 33, 37).
+shelf-selection-model={...}`), Edit in Shelf, Remove. The Measure items are the in-place aggregation change.
 
-Dual Axis (batch d5): the second measure pill menu lists `Dual Axis` (`tabdoc:dual-axis`, unregistered): `tableau-cli pill menu {"shelf":"rows","field":"[ds].[min:Total:qk]","item":"Dual Axis"}`. See tabdoc__toggle-dual-axis.md.
+Dual Axis: the second measure pill menu lists `Dual Axis` (`tabdoc:dual-axis`, unregistered): `tableau-cli pill menu {"shelf":"rows","field":"[ds].[min:Total:qk]","item":"Dual Axis"}`. See tabdoc__toggle-dual-axis.md.

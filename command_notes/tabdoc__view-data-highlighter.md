@@ -22,6 +22,6 @@ Highlighting members is `tabdoc:highlight-items` (below).
 - `tabdoc:highlight-worksheet {"worksheet"}` returned `{}` and changed nothing visible.
 
 ## Example
-    run tabdoc:view-data-highlighter {"worksheet":"d6-a","global-field-name":"[federated.1stationary0000000000000].[none:Rep:nk]","state":true}
+    run tabdoc:view-data-highlighter {"worksheet":"Sheet 1","global-field-name":"[<datasource-id>].[none:Rep:nk]","state":true}
 
 Verified live: card shown and hidden, two members highlighted, cleared; no document import.

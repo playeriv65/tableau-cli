@@ -3,7 +3,7 @@ Prefer: tableau-cli field menu  (it builds the arguments for you; `tableau-cli f
 # tabdoc:duplicate-fields
 
 ## Use
-The Data pane field menu's Duplicate item (checklist item 77): adds a calculated copy of a field, named
+The Data pane field menu's Duplicate item: adds a calculated copy of a field, named
 `<caption> (copy)`, so one sheet can color or format it differently. Not in the command catalogue and unknown to
 `invokeCommand` (Tableau registers it with the Data pane menu); run it through `tableau-cli field menu`.
 

@@ -20,6 +20,6 @@ registry id (`UNREGISTERED_COMMANDS`). The menu labels are the reverse of the co
 - Not in the shared session until the session is restarted from a main that has the entry.
 
 ## Example
-    run tabdoc:show-row-totals {"worksheet":"n2-a"} --show n2-a
+    run tabdoc:show-row-totals {"worksheet":"Sheet 1"} --show "Sheet 1"
 Verified live: on and off, XML `<rows total="true">` and the render (bold Grand Total row).
 No document import.

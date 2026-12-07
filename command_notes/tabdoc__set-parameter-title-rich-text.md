@@ -12,7 +12,7 @@ Edit Title of a parameter card on a dashboard (and the same title of the card on
 
 ## Preconditions
 - A parameter that exists and has a card on the dashboard (adding a sheet that uses the parameter adds the card,
-  `mode` slider or type_in). Run with `--show <dashboard>`. Created and verified on 4-2-Parameters.
+  `mode` slider or type_in). Run with `--show <dashboard>`.
 
 ## Traps
 - The worksheet's own XML is unchanged; the title lives in the dashboard zone.

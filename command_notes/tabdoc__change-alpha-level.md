@@ -4,7 +4,7 @@
 Marks card > Color > Opacity (mark opacity). No catalogue entry: runs by registry id. Found by calling
 `QSpinBox::setValue` on the popup's `TableauSpinBox` through Frida with the recorder attached: the spin box's
 `valueChanged` signal is what commits. Typing into the text box (`execute-ui-text-box-action set-text`), key clicks
-and `increment` fire nothing, which is why batch D3 saw no command.
+and `increment` fire nothing.
 
 ## Arguments that worked
 `{"alpha-level": 128}`: 0..255 (50 percent is 128 or 129; the popup sends percent * 2.55). Stored as

@@ -19,7 +19,7 @@ Dashboard and story formatting: shading, title, subtitle, text, story point capt
 - The board exists. The title rule only matters when the title is shown (`tabdoc:show-storyboard-title`).
 
 ## Traps
-- The old MCP tool wrote `element="table"` for the dashboard; Tableau's own command writes `dashboard`.
+- Tableau stores the style rule under the dashboard element.
 - Not tried: `saFontWeight`, `saFontStyle`, `saTextAlign` (names are in the enum), clearing a format.
 
 ## Example

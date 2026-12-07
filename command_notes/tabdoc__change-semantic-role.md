@@ -4,7 +4,7 @@ Prefer: tableau-cli field menu  (it builds the arguments for you; `tableau-cli f
 
 ## Use
 The Data pane field menu's Geographic Role (and Image Role) radio items: sets or clears a field's geographic role
-(checklist item 79, Country/Region). Not in the command catalogue and unknown to `invokeCommand`: Tableau registers
+(such as Country/Region). Not in the command catalogue and unknown to `invokeCommand`: Tableau registers
 it with the Data pane menu and gives each menu item an id. Run it through `tableau-cli field menu`.
 
 ## Arguments that worked
@@ -14,7 +14,7 @@ it with the Data pane menu and gives each menu item an id. Run it through `table
 - The grouped command builds the menu (`tabdoc:build-data-schema-field-context-menu`), takes the id of the item, runs the
   item's own parameters (`data-column-name="[Country].[Name]"`, `field-vector`) by that id, then rebuilds the menu and
   reads the radio group back: `{"menu": "Geographic Role", "selected": ["Country/Region"]}`. That is the readback to
-  trust (the old XML tool read `semantic-role` back and called a correct result an error).
+  trust.
 
 ## Preconditions
 - A dimension of the data source (a measure's menu offers the same roles). Latitude and Longitude are disabled for a

@@ -16,4 +16,4 @@ Label card > Alignment: horizontal and vertical alignment of the mark labels.
 - Send both `halign` and `valign`. `is-auto` true with the `*-auto` values gives `auto` (the default).
 
 ## Example
-    run tabdoc:change-label-align '{"worksheet":"9 - Waterfall","is-auto":false,"current-text-style":{"halign":"h-align-center","valign":"v-align-center"}}'
+    run tabdoc:change-label-align '{"worksheet":"Waterfall","is-auto":false,"current-text-style":{"halign":"h-align-center","valign":"v-align-center"}}'

@@ -19,4 +19,4 @@ Data pane field menu > Hierarchy > Create Hierarchy / Add to Hierarchy / Remove 
 - Level order is the order of `levels`, top first.
 
 ## Example
-    tableau-cli field hierarchy '{"name":"People","levels":["[Region]","[Rep]"]}' --datasource "Orders (Stationary Company Sales)"
+    tableau-cli field hierarchy '{"name":"People","levels":["[Region]","[Rep]"]}' --datasource "Sales Data"

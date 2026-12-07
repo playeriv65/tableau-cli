@@ -366,7 +366,7 @@ SCHEMA = {"schemaViewer": {"schemaViewerDataSources": {
             {"type": "column", "fn": "[ds.1].[Total]", "fieldCaption": "Sales Total", "name": "Total",
              "fieldRole": "measure", "fieldType": "quantitative", "dataType": "real", "formula": "[a]\n+1",
              "shouldDisplay": False}]}]}, "setsFieldList": [], "parametersFieldList": []},
-    "ds.2": {"datasource": "ds.2", "datasourceCaption": "Likert", "topLevelFields": {
+    "ds.2": {"datasource": "ds.2", "datasourceCaption": "Survey", "topLevelFields": {
         "dimensionsFieldList": [{"type": "column", "fn": "[ds.2].[Region]", "fieldCaption": "Region", "name": "Region",
                                  "fieldRole": "dimension", "fieldType": "nominal", "dataType": "cstring"}]},
         "setsFieldList": [], "parametersFieldList": []}}}}
@@ -402,7 +402,7 @@ class ReadFormatTest(TestCase):
         self.assertEqual(tableau_reads.fields_text(SCHEMA, read_args(search="Total"), spec).count("\n"), 0)
         self.assertEqual(tableau_reads.fields_text(SCHEMA, read_args(search="[ds.2].[Region]"), spec).count("\n"), 0)
         self.assertTrue(tableau_reads.fields_text(SCHEMA, read_args(search="Region"), spec).startswith("ambiguous: 2"))
-        self.assertEqual(tableau_reads.fields_text(SCHEMA, read_args(search="Region", datasource="Likert"),
+        self.assertEqual(tableau_reads.fields_text(SCHEMA, read_args(search="Region", datasource="Survey"),
                                                    spec).count("\n"), 0)
         for text in ("nope", None):
             with self.assertRaises(CliError):

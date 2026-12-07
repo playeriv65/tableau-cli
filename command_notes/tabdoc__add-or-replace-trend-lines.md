@@ -4,7 +4,7 @@ Prefer: tableau-cli analytics trend-line  (it builds the arguments for you; `tab
 
 ## Use
 Analytics > Trend Line, and removing it. Registered in the External API.
-Writes `<trendline fit="linear" enabled="true" .../>` in every pane. Format (item 32, dashed orange): see below.
+Writes `<trendline fit="linear" enabled="true" .../>` in every pane. Format: see below.
 
 ## Arguments that worked
 - `worksheet`, `fit-type` (`linear|polynomial|log|exp|power`), `state` (`true` adds or replaces, `false` removes),
@@ -18,7 +18,7 @@ Writes `<trendline fit="linear" enabled="true" .../>` in every pane. Format (ite
 - Other options (degree, confidence bands, force intercept zero, tooltips, per color) are `tabdoc:edit-trend-lines`
   (`degree`, `enable-confidence-bands`, `force-intercept-zero`, `enable-tooltips`, `exclude-color`); not run here.
 - The result is `{}`: read the sheet's XML for `<trendline`.
-- Format (CIS item 32, dashed orange): the Format > Lines pane is `set-sheet-style-*` on `elementTrendline`, scope
+- Format: the Format > Lines pane is `set-sheet-style-*` on `elementTrendline`, scope
   `fsNone`, empty `element-instance-id`. `tableau-cli sheet style` refuses `elementTrendline`; run the raw commands. The line
   colour is `saStrokeColor`; `saColor` writes only `color`, which does not change the line.
 

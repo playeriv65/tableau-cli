@@ -1,9 +1,8 @@
 # tabdoc:change-markers
 
 ## Use
-Marks card > Color > Effects > Markers (CIS 50, line markers on). No catalogue entry: it runs by registry id
-(`UNREGISTERED_COMMANDS`). Recorded from the Color popup's `EnumSwatchGridWidget` (`__mark_mark-markers`) with
-`tableau_command_recorder.py`.
+Marks card > Color > Effects > Markers. No catalogue entry: it runs by registry id
+(`UNREGISTERED_COMMANDS`). Recorded from the Color popup's `EnumSwatchGridWidget` (`__mark_mark-markers`).
 
 ## Arguments that worked
 `{"markers-mode": "mmm_all"}`. Values: `mmm_all` (markers on), `mmm_none` (off), `mmm_default` (automatic). Stored in the

@@ -1968,7 +1968,7 @@ class TableauSession:
 
     def repoint_datasource(self, request, id):
         """Data > <data source> > Edit Connection...: tabdoc desktop-edit-connection opens Tableau's open-file dialog,
-        which is answered with the course file's path (the driver's GetOpenFilePath hook)."""
+        which is answered with the selected file path (the driver's GetOpenFilePath hook)."""
         kind = "tabdoc:desktop-edit-connection"
         body = json_object(request.body)
         problem_text = NATIVE_OPERATIONS["repoint-datasource"].problem(body)
@@ -2029,7 +2029,7 @@ class TableauSession:
 
     def text_tables(self, id, connection):
         """[(object id, table, pivoted)] of the objects of the datasource `id` that read the text connection: a text
-        file's table is named after its file (`[Likert Results#csv]`)."""
+        file's table is named after its file (`[Survey#csv]`)."""
         document, _ = self.workbook_document()
         found = []
         for source in document.getElementsByTagName("datasource"):
@@ -2568,7 +2568,7 @@ class TableauSession:
                 # Desktop re-imports every posted <datasource> that has children: it compares it with
                 # the live one (tabdata DataSourceDOMCompare::CompareDataSourceDOMs) and adds a renamed
                 # copy ("<name> (复制)", caption "<caption> (2)") when they differ, which an unchanged
-                # migrated legacy datasource does (6-2-Undersea-Cables). A childless <datasource> is a
+                # migrated legacy datasource does. A childless <datasource> is a
                 # reference that binds to the live datasource of that name, so only the applied one is
                 # posted in full. The Parameters datasource is parsed separately and stays whole.
                 for container in children(workbook, "datasources"):
@@ -3865,7 +3865,7 @@ def keep_nested_flow_zones(document):
     child zone and fills a layout-flow parent of the same orientation (same param and x/y/w/h). The
     Layout pane's own edits never do this (tabdoc move-zone-within-layout-tree keeps it), so building
     a nested container zone by zone through document applies lost it the moment it got its first
-    child (Superstore Overview: zone 44 horz, only child of 26 horz). A zone with two or more children
+    child. A zone with two or more children
     is kept. Such a zone is posted one layout unit narrower (shorter when it has no width), which the
     reader keeps; Tableau lays it out to its parent's size again when it next shows the dashboard (the
     apply alone keeps the narrower size, which a save then writes: post_document shows the dashboard).

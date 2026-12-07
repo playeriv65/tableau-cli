@@ -25,4 +25,4 @@ or write anywhere. The File menu is reached by three grouped commands with guard
 - Sheet pictures are `read image`, not export.
 
 ## Example
-    tableau-cli workbook save-as {"filePath":"D:/.../session/out.twbx"}
+    tableau-cli workbook save-as {"filePath":"C:/TableauCLI/session/out.twbx"}

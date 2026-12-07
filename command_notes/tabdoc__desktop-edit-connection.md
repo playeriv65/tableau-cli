@@ -14,7 +14,7 @@ guard closes the dialog and `run` fails with "Tableau showed a dialog").
 - A private session; the data source has a file connection (Excel or text).
 
 ## Example
-    datasource repoint '{"file":"sales.xlsx"}' --datasource "Orders (Stationary Company Sales-2)"
+    datasource repoint '{"file":"sales.xlsx"}' --datasource "Sales Data"
 
 ## Traps
 - Use `datasource repoint '{"file":"<file name>"}' --datasource <caption>`: it also handles an extract. Edit

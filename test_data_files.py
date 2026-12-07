@@ -354,11 +354,11 @@ class SessionCopyTest(TestCase):
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         with tempfile.TemporaryDirectory(dir=HERE) as folder:
-            source = Path(folder) / "Lecture 6 - Exercise 3.twbx"
+            source = Path(folder) / "Sample Workbook.twbx"
             source.write_bytes(b"workbook")
             session = Path(folder) / "session"
             session.mkdir()
             owned = module.copy_session_workbook(source, session)
-            self.assertEqual(owned, session / "Lecture 6 - Exercise 3.twbx")
+            self.assertEqual(owned, session / "Sample Workbook.twbx")
             self.assertEqual(owned.read_bytes(), b"workbook")
             self.assertEqual(module.copy_session_workbook(owned, session), owned)  # already in the session folder

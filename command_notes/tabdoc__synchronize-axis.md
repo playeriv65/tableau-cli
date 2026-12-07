@@ -13,7 +13,7 @@ None. The command needs a selected axis (`selector` or `selection`). Tried on a 
 A dual axis.
 
 ## Traps
-Node selections have no native command (HANDOFF, Saved selection), so the axis cannot be selected through commands.
+Node selections have no native command, so the axis cannot be selected through commands.
 
 ## Example
     run tabdoc:set-axis-fold-state {"worksheet":"S","fn":"[ds].[min:Total:qk]","axis-orientation":"o-vert","duplicate-index":0,"axis-fold-state":"synchronized"}

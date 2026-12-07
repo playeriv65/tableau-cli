@@ -6,7 +6,7 @@ Prefer: tableau-cli sheet cards  (it builds the arguments for you; `tableau-cli 
 Worksheet > Show Cards toggles: `tabui:view-rows-shelf`, `view-columns-shelf`, `view-marks-shelf`, `view-filters-shelf`,
 `view-pages-shelf`, `view-caption-card`, `view-summary-card` (and `view-title-card`) are toggle menu actions without
 arguments; `tabui:reset-cards` is Reset Cards. They carry a `workspace` object JSON cannot hold, so the bridge triggers
-the menu action (`UI_COMMANDS` in tableau_desktop_ui.py; ids from the menu list of batch D6).
+the menu action (`UI_COMMANDS` in tableau_desktop_ui.py).
 
 ## Arguments that worked
 `{}`. Each call flips one card; the window XML (`read window <sheet>`) lists `<card type="rows"/>`, `columns`, `marks`,

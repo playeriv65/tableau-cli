@@ -5,7 +5,7 @@ Prefer: tableau-cli sheet fit  (it builds the arguments for you; `tableau-cli sh
 ## Use
 The toolbar's Fit dropdown (View > Fit: Standard, Fit Width, Fit Height, Entire View; the combo box is
 `ToolbarZoomComboBox`). The value is a percent for Standard and a negative code for the fits. Recorded by setting the combo
-box's index through Frida with the recorder attached (CIS View > Fit).
+box's index through Frida with the recorder attached.
 
 ## Arguments that worked
 `{"worksheet": "<sheet>", "zoom-level": -2}` with the sheet shown (`run --show <sheet>`); the window XML (`read window`)

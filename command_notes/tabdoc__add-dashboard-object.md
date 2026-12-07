@@ -2,8 +2,7 @@
 
 ## Use
 The Dashboard pane's own object drop: adds any object of the Objects list to a dashboard, including the ones
-`add-object-to-dashboard` cannot make (Image, Navigation and Download buttons). Web Page (`object.web`) is not covered:
-by the user's decision no embedded web page work is done here. Returns `{}`; read the new
+`add-object-to-dashboard` cannot make (Image, Navigation and Download buttons). The CLI omits embedded web objects. Returns `{}`; read the new
 zone id from `read xml <dashboard>`.
 
 ## Arguments that worked

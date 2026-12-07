@@ -9,8 +9,7 @@ Annotate > Mark, Point or Area. The `tableau-cli sheet annotate` runs the steps 
 - `worksheet`, `annotate-enum` (`mark` | `point` | `area`), `target-point` `{"x": 600, "y": 500}` in view pixels,
   `rich-text-content` (any text), and `selection-list` `[{"selectionType":"tuples","objectIds":[11]}]`.
 - The tuple id comes from selecting a mark first: `tabdoc:select-by-value {"worksheet": S, "selection-update-type":
-  "select-replace", "dimension-value-selection-models": [{"qualified-field-caption": "[Orders (Stationary Company
-  Sales)].[Rep]", "select-values": ["Andrews"]}]}`, then `tabdoc:get-selection-info {"worksheet": S}`
+  "select-replace", "dimension-value-selection-models": [{"qualified-field-caption": "[Sales Data].[Rep]", "select-values": ["North"]}]}`, then `tabdoc:get-selection-info {"worksheet": S}`
   (`selectionList[].objectIds`).
 - Read back: `tabdoc:get-annotations {"worksheet": S}` (`annotationId`, `annotateEnum`, `targetPoint`, `areaRect`,
   `annotationPlainText`) and `read xml` (`<annotations><annotation class="point|area" id=...>`).
